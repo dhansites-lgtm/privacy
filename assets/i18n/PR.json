@@ -1,0 +1,170 @@
+{
+  "en": {
+    "name": "Dynamic Booking Price Rules",
+    "teaser": "Peak, early-bird and group prices, automatically",
+    "features": [
+      "Weekend, peak-hour, festival and last-minute prices",
+      "Early-bird and group discounts",
+      "Rounding, a price floor and combined rules",
+      "Test any price before clients see it"
+    ],
+    "description": "Your Saturday slots fill up in an hour while Tuesday mornings sit empty, yet every slot costs the same. Booking Price Rules lets you price your time the way it's actually worth.\n\nCreate rules such as \"Weekends +20%\", \"Weekday mornings -10%\", \"Booked 7 days ahead -5%\" or \"Last minute +15%\". A rule can cover certain days, a time window, a date range, chosen services, how far ahead the client books and a minimum group size. Raise or lower the price by a percent or an amount, or set a fixed price.\n\nPricing options let you round new prices to a neat number, set the lowest price a discount can reach, and choose whether only the first matching rule applies or every matching rule stacks in order. A price tester shows exactly what a client would pay for any service, date, time and group size.\n\nThe new price is charged automatically at checkout, including services priced by option. Tip: mention your peak and off-peak rates in the service description, because the booking page shows your standard price until checkout.\n\nServices with a custom text price keep their normal price. Free: 1 rule. Pro: unlimited rules, group and notice conditions, rounding and minimum price, free for 14 days.",
+    "keywords": [
+      "dynamic pricing",
+      "peak pricing",
+      "weekend rates",
+      "early bird discount",
+      "group discount"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Unlimited price rules",
+      "Day, time and date rules": "Day, time and date rules",
+      "Rules per service": "Rules per service",
+      "Basic": "Basic",
+      "1 price rule": "1 price rule",
+      "Percent, amount or set price": "Percent, amount or set price",
+      "Charged automatically at checkout": "Charged automatically at checkout"
+    }
+  },
+  "fr": {
+    "name": "Règles de prix de réservation",
+    "teaser": "Prix automatiques : pointe, anticipé, groupe",
+    "features": [
+      "Prix week-end, pointe, fêtes et dernière minute",
+      "Remises réservation anticipée et groupe",
+      "Arrondi, prix minimum et règles combinées",
+      "Testez tout prix avant que vos clients le voient"
+    ],
+    "description": "Vos créneaux du samedi sont pleins en une heure, le mardi matin reste vide, mais tout coûte pareil. Booking Price Rules fixe le prix de votre temps à sa vraie valeur.\n\nCréez des règles comme « Week-ends +20 % », « Matins en semaine -10 % », « Réservé 7 jours avant -5 % » ou « Dernière minute +15 % ». Une règle peut cibler jours, plage horaire, dates, services, délai de réservation et taille minimale de groupe. Augmentez ou baissez le prix d'un pourcentage ou d'un montant, ou fixez-le.\n\nLes options arrondissent les prix, fixent le plancher d'une remise et décident si seule la première règle applicable joue ou si toutes se cumulent dans l'ordre. Un testeur affiche ce que paierait un client selon service, date, heure et taille de groupe.\n\nLe nouveau prix est facturé automatiquement au paiement, y compris pour les services tarifés par option. Astuce : citez vos tarifs de pointe et de creux dans la description du service : la page de réservation affiche le prix standard jusqu'au paiement.\n\nLes services au prix en texte libre gardent leur prix. Gratuit : 1 règle. Pro : règles illimitées, conditions de groupe et de délai, arrondi et prix minimum, 14 jours gratuits.",
+    "keywords": [
+      "tarification dynamique",
+      "prix heures de pointe",
+      "tarif week-end",
+      "remise réservation anticipée",
+      "remise de groupe"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Règles de prix illimitées",
+      "Day, time and date rules": "Règles par jour, heure et date",
+      "Rules per service": "Règles par service",
+      "Basic": "Basic",
+      "1 price rule": "1 règle de prix",
+      "Percent, amount or set price": "Pourcentage, montant ou prix fixe",
+      "Charged automatically at checkout": "Facturé automatiquement au paiement"
+    }
+  },
+  "de": {
+    "name": "Dynamische Buchungspreise",
+    "teaser": "Spitzen-, Frühbucher-, Gruppenpreise automatisch",
+    "features": [
+      "Preise für Wochenende, Stoßzeiten, Feiertage, kurzfristig",
+      "Frühbucher- und Gruppenrabatte",
+      "Runden, Preisuntergrenze und kombinierte Regeln",
+      "Jeden Preis testen, bevor Kunden ihn sehen"
+    ],
+    "description": "Samstagstermine sind in einer Stunde weg, dienstagvormittags bleibt alles leer, doch jeder Termin kostet gleich viel. Mit Booking Price Rules bepreisen Sie Ihre Zeit nach ihrem wahren Wert.\n\nLegen Sie Regeln an wie „Wochenende +20 %“, „Wochentag vormittags -10 %“, „7 Tage im Voraus gebucht -5 %“ oder „Kurzfristig +15 %“. Eine Regel kann Tage, Zeitfenster, Zeiträume, bestimmte Leistungen, den Buchungsvorlauf und eine Mindestgruppengröße abdecken. Preis um Prozent oder Betrag erhöhen oder senken, oder Festpreis setzen.\n\nOptionen runden Preise, setzen eine Untergrenze für Rabatte und bestimmen, ob nur die erste passende Regel gilt oder alle passenden nacheinander greifen. Ein Preistester zeigt, was ein Kunde für Leistung, Datum, Uhrzeit und Gruppengröße zahlen würde.\n\nDer neue Preis wird an der Kasse automatisch berechnet, auch bei Leistungen mit Preis pro Option. Tipp: Nennen Sie Stoßzeit- und Ruhezeit-Preise in der Leistungsbeschreibung; die Buchungsseite zeigt bis zur Kasse den Standardpreis.\n\nLeistungen mit individuellem Textpreis behalten ihren Preis. Kostenlos: 1 Regel. Pro: unbegrenzte Regeln, Gruppen- und Vorlaufbedingungen, Runden und Mindestpreis, 14 Tage kostenlos.",
+    "keywords": [
+      "dynamische preise",
+      "spitzenpreise",
+      "wochenendtarif",
+      "frühbucherrabatt",
+      "gruppenrabatt"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Unbegrenzte Preisregeln",
+      "Day, time and date rules": "Regeln nach Tag, Uhrzeit, Datum",
+      "Rules per service": "Regeln pro Leistung",
+      "Basic": "Basic",
+      "1 price rule": "1 Preisregel",
+      "Percent, amount or set price": "Prozent, Betrag oder Festpreis",
+      "Charged automatically at checkout": "Automatisch an der Kasse berechnet"
+    }
+  },
+  "it": {
+    "name": "Prezzi dinamici prenotazioni",
+    "teaser": "Prezzi automatici: picco, anticipo, gruppo",
+    "features": [
+      "Prezzi per weekend, ore di punta, festività, last minute",
+      "Sconti per prenotazione anticipata e gruppi",
+      "Arrotondamento, prezzo minimo e regole combinate",
+      "Prova ogni prezzo prima che lo vedano i clienti"
+    ],
+    "description": "Gli slot del sabato si riempiono in un'ora, il martedì mattina resta vuoto, eppure costano tutti uguale. Con Booking Price Rules dai al tuo tempo il prezzo che vale.\n\nCrea regole come «Weekend +20%», «Mattine feriali -10%», «Prenotato 7 giorni prima -5%» o «Last minute +15%». Una regola può valere per giorni, fasce orarie, periodi, servizi scelti, anticipo di prenotazione e gruppo minimo. Aumenta o riduci il prezzo di una percentuale o importo, oppure fissalo.\n\nLe opzioni arrotondano i prezzi, fissano il minimo raggiungibile da uno sconto e decidono se vale solo la prima regola corrispondente o se si sommano tutte in ordine. Un simulatore mostra quanto pagherebbe un cliente per servizio, data, ora e gruppo.\n\nIl nuovo prezzo è addebitato automaticamente al pagamento, anche per i servizi con prezzo per opzione. Consiglio: indica le tariffe di punta e di bassa richiesta nella descrizione del servizio: la pagina di prenotazione mostra il prezzo standard fino al pagamento.\n\nI servizi con prezzo a testo personalizzato restano al prezzo normale. Gratis: 1 regola. Pro: regole illimitate, condizioni di gruppo e anticipo, arrotondamento e prezzo minimo, gratis per 14 giorni.",
+    "keywords": [
+      "prezzi dinamici",
+      "prezzi ore di punta",
+      "tariffe weekend",
+      "sconto anticipo",
+      "sconto gruppi"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Regole di prezzo illimitate",
+      "Day, time and date rules": "Regole per giorno, ora e data",
+      "Rules per service": "Regole per servizio",
+      "Basic": "Basic",
+      "1 price rule": "1 regola di prezzo",
+      "Percent, amount or set price": "Percentuale, importo o prezzo fisso",
+      "Charged automatically at checkout": "Addebito automatico al pagamento"
+    }
+  },
+  "es": {
+    "name": "Precios dinámicos de reservas",
+    "teaser": "Precios automáticos: pico, anticipo y grupo",
+    "features": [
+      "Precios de fin de semana, hora punta y última hora",
+      "Descuentos por reserva anticipada y por grupo",
+      "Redondeo, precio mínimo y reglas combinadas",
+      "Prueba cualquier precio antes de que lo vean"
+    ],
+    "description": "Tus citas del sábado se llenan en una hora, los martes por la mañana siguen vacíos, y todas cuestan lo mismo. Booking Price Rules da a tu tiempo el precio que realmente vale.\n\nCrea reglas como «Fines de semana +20 %», «Mañanas entre semana -10 %», «Reservado con 7 días de antelación -5 %» o «Última hora +15 %». Una regla puede aplicarse a días, horarios, fechas, servicios, la antelación de la reserva y un tamaño mínimo de grupo. Sube o baja el precio con un porcentaje o un importe, o fija uno.\n\nLas opciones redondean los precios, fijan el mínimo de un descuento y eligen si solo se aplica la primera regla coincidente o se acumulan todas por orden. Un probador muestra lo que pagaría un cliente por servicio, fecha, hora y grupo.\n\nEl nuevo precio se cobra automáticamente al pagar, incluidos los servicios con precio por opción. Consejo: indica tus tarifas de hora punta y valle en la descripción del servicio; la página de reservas muestra el precio estándar hasta el pago.\n\nLos servicios con precio en texto personalizado mantienen su precio. Gratis: 1 regla. Pro: reglas ilimitadas, condiciones de grupo y antelación, redondeo y precio mínimo, 14 días gratis.",
+    "keywords": [
+      "precios dinámicos",
+      "precios hora punta",
+      "tarifa fin de semana",
+      "descuento anticipado",
+      "descuento por grupo"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Reglas de precio ilimitadas",
+      "Day, time and date rules": "Reglas por día, hora y fecha",
+      "Rules per service": "Reglas por servicio",
+      "Basic": "Basic",
+      "1 price rule": "1 regla de precio",
+      "Percent, amount or set price": "Porcentaje, importe o precio fijo",
+      "Charged automatically at checkout": "Cobro automático al pagar"
+    }
+  },
+  "pt": {
+    "name": "Preços dinâmicos de reservas",
+    "teaser": "Preços automáticos: pico, antecipação e grupo",
+    "features": [
+      "Preços de fim de semana, pico, feriados e última hora",
+      "Descontos para reserva antecipada e grupos",
+      "Arredondamento, preço mínimo e regras combinadas",
+      "Teste qualquer preço antes de os clientes verem"
+    ],
+    "description": "Seus horários de sábado lotam em uma hora, as manhãs de terça ficam vazias, e todos custam o mesmo. O Booking Price Rules permite cobrar pelo valor real do seu tempo.\n\nCrie regras como “Fins de semana +20%”, “Manhãs em dias úteis -10%”, “Agendado com 7 dias de antecedência -5%” ou “Última hora +15%”. Uma regra pode valer para dias, horários, períodos, serviços, antecedência da reserva e tamanho mínimo de grupo. Aumente ou reduza o preço por porcentagem ou valor, ou defina um preço fixo.\n\nAs opções arredondam os preços, definem o piso de um desconto e escolhem se vale só a primeira regra compatível ou se todas se somam em ordem. Um testador mostra quanto o cliente pagaria por serviço, data, horário e grupo.\n\nO novo preço é cobrado automaticamente no pagamento, inclusive em serviços com preço por opção. Dica: informe suas tarifas de pico e de menor movimento na descrição do serviço, pois a página de agendamento mostra o preço padrão até o pagamento.\n\nServiços com preço em texto personalizado mantêm o preço normal. Grátis: 1 regra. Pro: regras ilimitadas, condições de grupo e antecedência, arredondamento e preço mínimo, 14 dias grátis.",
+    "keywords": [
+      "preços dinâmicos",
+      "preço horário de pico",
+      "tarifa fim de semana",
+      "desconto antecipado",
+      "desconto para grupos"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited price rules": "Regras de preço ilimitadas",
+      "Day, time and date rules": "Regras por dia, hora e data",
+      "Rules per service": "Regras por serviço",
+      "Basic": "Basic",
+      "1 price rule": "1 regra de preço",
+      "Percent, amount or set price": "Porcentagem, valor ou preço fixo",
+      "Charged automatically at checkout": "Cobrado automaticamente no pagamento"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "en": {
+    "name": "Clinic Intake & Consent Forms",
+    "teaser": "Patient intake forms with signed consent",
+    "features": [
+      "Patients send medical history online before their visit",
+      "Signed consent saved with name, date and exact wording",
+      "Review, print as PDF or export forms to CSV",
+      "Email patients the form link when they book"
+    ],
+    "description": "Stop handing patients a clipboard. Clinic Intake and Consent adds a ready-made patient intake form to your site, so new patients send their details, medical history, medications, allergies and signed consent before they arrive.\n\nBuilt for physiotherapy, chiropractic, dental, massage and wellness clinics. Patients see one clear form that works on phones. They tick the consent box and type their name to sign, and the app stores the exact consent text they agreed to with the date and time.\n\nWhen a patient books an appointment, the app can email them a link to your form automatically. Patients who already sent a form are skipped.\n\nYour team reviews every form in one dashboard page and gets an alert when a new one arrives. Filter new, reviewed and archived forms, add private staff notes, print any signed form or save it as a PDF, and download your forms as a CSV spreadsheet.\n\nYou control the wording: clinic name, introduction, consent text and thank-you message, plus optional pain level and emergency contact questions.\n\nPatient answers are stored in your site's CMS and only site admins can read them.",
+    "keywords": [
+      "intake form",
+      "consent form",
+      "patient form",
+      "waiver",
+      "medical history"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Unlimited intake forms",
+      "Signed consent on every form": "Signed consent on every form",
+      "Staff notes and review status": "Staff notes and review status",
+      "Custom consent text and questions": "Custom consent text and questions",
+      "Basic": "Basic",
+      "10 forms a month": "10 forms a month",
+      "Signed consent records": "Signed consent records",
+      "Custom questions": "Custom questions"
+    }
+  },
+  "fr": {
+    "name": "Fiches patient & consentement",
+    "teaser": "Fiches patient avec consentement signé",
+    "features": [
+      "Les patients envoient leurs antécédents avant la visite",
+      "Consentement signé gardé avec nom, date et texte exact",
+      "Consultez, imprimez en PDF ou exportez en CSV",
+      "Lien du formulaire envoyé par e-mail à la réservation"
+    ],
+    "description": "Fini la planchette. Clinic Intake and Consent ajoute à votre site une fiche d'admission prête à l'emploi : les nouveaux patients envoient coordonnées, antécédents médicaux, médicaments, allergies et consentement signé avant d'arriver.\n\nPour les cliniques de kinésithérapie, chiropraxie, dentaires, de massage et de bien-être. Le patient voit un formulaire clair sur téléphone, coche le consentement et tape son nom pour signer. L'application enregistre le texte exact accepté, avec date et heure.\n\nÀ la réservation, l'application peut envoyer automatiquement le lien du formulaire par e-mail. Ceux qui ont déjà envoyé une fiche sont ignorés.\n\nVotre équipe consulte tous les formulaires sur une page du tableau de bord et reçoit une alerte à chaque nouveau. Filtrez les formulaires nouveaux, revus et archivés, ajoutez des notes privées, imprimez un formulaire signé ou enregistrez-le en PDF, et téléchargez-les en CSV.\n\nVous gérez les textes : nom de la clinique, introduction, consentement et message de remerciement, avec en option des questions sur la douleur et le contact d'urgence.\n\nLes réponses des patients sont stockées dans le CMS de votre site, lisibles uniquement par ses administrateurs.",
+    "keywords": [
+      "fiche d'admission",
+      "consentement patient",
+      "formulaire patient",
+      "décharge",
+      "antécédents médicaux"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Fiches d'admission illimitées",
+      "Signed consent on every form": "Consentement signé sur chaque fiche",
+      "Staff notes and review status": "Notes d'équipe et statut de revue",
+      "Custom consent text and questions": "Consentement et questions sur mesure",
+      "Basic": "Basic",
+      "10 forms a month": "10 fiches par mois",
+      "Signed consent records": "Consentements signés enregistrés",
+      "Custom questions": "Questions personnalisées"
+    }
+  },
+  "de": {
+    "name": "Patientenbogen & Einwilligung",
+    "teaser": "Patientenbögen mit unterschriebener Einwilligung",
+    "features": [
+      "Patienten senden ihre Krankengeschichte vorab online",
+      "Einwilligung mit Name, Datum und genauem Wortlaut",
+      "Prüfen, als PDF drucken oder als CSV exportieren",
+      "Formular-Link per E-Mail bei der Buchung senden"
+    ],
+    "description": "Schluss mit dem Klemmbrett. Clinic Intake and Consent bringt einen fertigen Patientenbogen auf Ihre Website: Neue Patienten senden Angaben, Krankengeschichte, Medikamente, Allergien und unterschriebene Einwilligung, bevor sie kommen.\n\nFür Physiotherapie-, Chiropraktik-, Zahnarzt-, Massage- und Wellnesspraxen. Patienten sehen ein klares Formular fürs Handy, setzen das Häkchen bei der Einwilligung und tippen zur Unterschrift ihren Namen. Die App speichert den genauen Einwilligungstext mit Datum und Uhrzeit.\n\nBucht ein Patient einen Termin, kann die App ihm automatisch den Link zu Ihrem Formular mailen. Wer schon ein Formular gesendet hat, wird übersprungen.\n\nIhr Team prüft alle Formulare auf einer Dashboard-Seite und wird bei neuen benachrichtigt. Filtern Sie neue, geprüfte und archivierte Formulare, fügen Sie private Team-Notizen hinzu, drucken Sie unterschriebene Formulare oder speichern Sie sie als PDF und laden Sie alle als CSV herunter.\n\nDen Wortlaut bestimmen Sie: Praxisname, Einleitung, Einwilligungstext und Dankesnachricht, dazu optionale Fragen zu Schmerzniveau und Notfallkontakt.\n\nPatientenantworten liegen im CMS Ihrer Website und sind nur für Website-Admins lesbar.",
+    "keywords": [
+      "anamnesebogen",
+      "einwilligungserklärung",
+      "patientenformular",
+      "haftungsausschluss",
+      "krankengeschichte"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Unbegrenzte Patientenbögen",
+      "Signed consent on every form": "Unterschriebene Einwilligung je Bogen",
+      "Staff notes and review status": "Team-Notizen und Prüfstatus",
+      "Custom consent text and questions": "Eigener Einwilligungstext und Fragen",
+      "Basic": "Basic",
+      "10 forms a month": "10 Formulare pro Monat",
+      "Signed consent records": "Signierte Einwilligungen gespeichert",
+      "Custom questions": "Eigene Fragen"
+    }
+  },
+  "it": {
+    "name": "Moduli paziente e consenso",
+    "teaser": "Moduli paziente con consenso firmato",
+    "features": [
+      "I pazienti inviano l'anamnesi online prima della visita",
+      "Consenso firmato salvato con nome, data e testo esatto",
+      "Controlla, stampa in PDF o esporta in CSV",
+      "Invia ai pazienti il link al modulo alla prenotazione"
+    ],
+    "description": "Basta cartelline da compilare. Clinic Intake and Consent aggiunge al tuo sito un modulo paziente già pronto: i nuovi pazienti inviano dati, anamnesi, farmaci, allergie e consenso firmato prima di arrivare.\n\nPensato per studi di fisioterapia, chiropratica, odontoiatria, massaggi e benessere. Il paziente vede un modulo chiaro per smartphone, spunta il consenso e scrive il nome per firmare. L'app conserva il testo esatto accettato, con data e ora.\n\nQuando un paziente prenota, l'app può inviargli automaticamente via email il link al modulo. Chi ha già inviato un modulo viene saltato.\n\nIl tuo team controlla tutti i moduli in una pagina della dashboard e riceve un avviso per ogni nuovo modulo. Filtra moduli nuovi, controllati e archiviati, aggiungi note private, stampa i moduli firmati o salvali in PDF e scaricali in CSV.\n\nDecidi tu il testo: nome dello studio, introduzione, consenso e messaggio di ringraziamento, più domande facoltative su livello di dolore e contatto di emergenza.\n\nLe risposte dei pazienti sono nel CMS del tuo sito e le leggono solo gli amministratori.",
+    "keywords": [
+      "modulo anamnesi",
+      "modulo consenso",
+      "scheda paziente",
+      "liberatoria",
+      "storia clinica"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Moduli paziente illimitati",
+      "Signed consent on every form": "Consenso firmato su ogni modulo",
+      "Staff notes and review status": "Note dello staff e stato di revisione",
+      "Custom consent text and questions": "Consenso e domande personalizzati",
+      "Basic": "Basic",
+      "10 forms a month": "10 moduli al mese",
+      "Signed consent records": "Consensi firmati registrati",
+      "Custom questions": "Domande personalizzate"
+    }
+  },
+  "es": {
+    "name": "Admisión y consentimiento",
+    "teaser": "Formularios con consentimiento firmado",
+    "features": [
+      "Los pacientes envían su historial médico antes de venir",
+      "Consentimiento firmado con nombre, fecha y texto exacto",
+      "Revisa, imprime en PDF o exporta formularios a CSV",
+      "Envía por email el enlace del formulario al reservar"
+    ],
+    "description": "Deja la carpeta de papeles. Clinic Intake and Consent añade a tu sitio un formulario de admisión listo: los pacientes nuevos envían datos, historial médico, medicación, alergias y consentimiento firmado antes de llegar.\n\nPensado para clínicas de fisioterapia, quiropráctica, dentales, de masajes y bienestar. El paciente ve un formulario claro para el móvil, marca el consentimiento y escribe su nombre para firmar. La app guarda el texto exacto aceptado, con fecha y hora.\n\nCuando un paciente reserva una cita, la app puede enviarle por email el enlace a tu formulario. Quien ya envió uno se omite.\n\nTu equipo revisa todos los formularios en una página del panel y recibe un aviso con cada nuevo. Filtra los nuevos, revisados y archivados, añade notas privadas, imprime los firmados o guárdalos en PDF, y descarga los formularios en CSV.\n\nTú controlas los textos: nombre de la clínica, introducción, consentimiento y mensaje de agradecimiento, además de preguntas opcionales sobre el nivel de dolor y el contacto de emergencia.\n\nLas respuestas se guardan en el CMS de tu sitio y solo los administradores pueden leerlas.",
+    "keywords": [
+      "ficha de paciente",
+      "formulario de consentimiento",
+      "formulario de admisión",
+      "descargo de responsabilidad",
+      "historial médico"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Formularios de admisión ilimitados",
+      "Signed consent on every form": "Consentimiento firmado en cada ficha",
+      "Staff notes and review status": "Notas del equipo y estado de revisión",
+      "Custom consent text and questions": "Consentimiento y preguntas propios",
+      "Basic": "Basic",
+      "10 forms a month": "10 formularios al mes",
+      "Signed consent records": "Registros de consentimiento firmado",
+      "Custom questions": "Preguntas personalizadas"
+    }
+  },
+  "pt": {
+    "name": "Anamnese e consentimento",
+    "teaser": "Fichas de pacientes com consentimento assinado",
+    "features": [
+      "Pacientes enviam o histórico de saúde antes da consulta",
+      "Consentimento assinado salvo com nome, data e texto exato",
+      "Revise, imprima em PDF ou exporte para CSV",
+      "Envie por e-mail o link do formulário ao agendar"
+    ],
+    "description": "Chega de prancheta. O Clinic Intake and Consent adiciona ao seu site uma ficha de admissão pronta: os novos pacientes enviam dados, histórico médico, medicamentos, alergias e consentimento assinado antes de chegar.\n\nFeito para clínicas de fisioterapia, quiropraxia, odontologia, massagem e bem-estar. O paciente vê um formulário claro para celular, marca o consentimento e digita o nome para assinar. O app guarda o texto exato aceito, com data e hora.\n\nQuando um paciente agenda um horário, o app pode enviar automaticamente por e-mail o link do formulário. Quem já enviou uma ficha é ignorado.\n\nSua equipe revisa todos os formulários em uma página do painel e recebe um alerta a cada novo. Filtre novos, revisados e arquivados, adicione notas privadas, imprima os assinados ou salve em PDF e baixe tudo em CSV.\n\nVocê controla os textos: nome da clínica, introdução, consentimento e mensagem de agradecimento, além de perguntas opcionais sobre nível de dor e contato de emergência.\n\nAs respostas dos pacientes ficam no CMS do seu site e só os administradores podem lê-las.",
+    "keywords": [
+      "ficha de anamnese",
+      "termo de consentimento",
+      "ficha do paciente",
+      "termo de responsabilidade",
+      "histórico médico"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "Unlimited intake forms": "Formulários de paciente ilimitados",
+      "Signed consent on every form": "Consentimento assinado em cada ficha",
+      "Staff notes and review status": "Notas da equipe e status da revisão",
+      "Custom consent text and questions": "Consentimento e perguntas próprios",
+      "Basic": "Basic",
+      "10 forms a month": "10 formulários por mês",
+      "Signed consent records": "Registros de consentimento assinado",
+      "Custom questions": "Perguntas personalizadas"
+    }
+  }
+}

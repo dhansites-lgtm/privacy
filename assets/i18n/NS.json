@@ -1,0 +1,170 @@
+{
+  "en": {
+    "name": "No-Show Guard & Waitlist",
+    "teaser": "Stop no-shows and refill cancelled times",
+    "features": [
+      "No-show rate, repeat clients and near-limit warnings",
+      "Block a client from booking online in one click",
+      "Auto-block after a set number of no-shows (Pro)",
+      "Waitlist emails clients when a time opens up"
+    ],
+    "description": "Every missed appointment is a slot you could have given to someone else. No-Show Guard reads the No-Show marks from your Booking Calendar and puts them to work.\n\nSee each client's missed appointments, your no-show rate and this month against last. Block a client from booking online in one click; they can still call or message you. Add a private note, unblock any time, and download the list as a CSV.\n\nNew: a waitlist for busy weeks. Add the \"Join the Waitlist\" form to your site and clients choose the days and times that suit them. When a booking is cancelled, matching clients get an email with a link to book the free time. Blocked clients are skipped.\n\nOn the Pro plan, block clients automatically when they reach a rule such as 3 no-shows in 180 days, and send unlimited waitlist offers (the free plan includes 3 a month). Try Pro free for 14 days.\n\nBuilt for clinics, salons and studios. Existing bookings are never cancelled, and if the app can't complete its check, the booking goes ahead as normal.",
+    "keywords": [
+      "no-show",
+      "block clients",
+      "missed appointments",
+      "waitlist",
+      "cancellations"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "See every client's no-shows",
+      "Block clients from booking online": "Block clients from booking online",
+      "Private notes on blocked clients": "Private notes on blocked clients",
+      "Pro": "Pro",
+      "Everything in the free plan": "Everything in the free plan",
+      "Automatic blocking rules": "Automatic blocking rules",
+      "Set your own limit and time period": "Set your own limit and time period"
+    }
+  },
+  "fr": {
+    "name": "Absences & liste d'attente",
+    "teaser": "Stop aux absences, remplissez les annulations",
+    "features": [
+      "Taux d'absence, récidivistes, alertes de seuil",
+      "Bloquez la réservation en ligne d'un client en un clic",
+      "Blocage auto après un nombre d'absences fixé (Pro)",
+      "Liste d'attente : e-mail dès qu'un créneau se libère"
+    ],
+    "description": "Chaque rendez-vous manqué est un créneau que vous auriez pu donner à un autre. No-Show Guard lit les absences marquées dans votre Booking Calendar et les met à profit.\n\nVoyez les absences de chaque client, votre taux d'absence et ce mois-ci comparé au précédent. Bloquez la réservation en ligne d'un client en un clic ; il peut toujours vous appeler ou vous écrire. Ajoutez une note privée, débloquez à tout moment et téléchargez la liste en CSV.\n\nNouveau : une liste d'attente pour les semaines chargées. Ajoutez le formulaire « Rejoindre la liste d'attente » à votre site et vos clients choisissent leurs jours et heures. Quand une réservation est annulée, les clients concernés reçoivent un e-mail avec un lien pour réserver le créneau. Les clients bloqués sont ignorés.\n\nAvec Pro, bloquez automatiquement les clients qui atteignent une règle comme 3 absences en 180 jours, et envoyez des offres de liste d'attente illimitées (3 par mois en gratuit). Essayez Pro gratuitement 14 jours.\n\nConçu pour les cliniques, salons et studios. Les réservations existantes ne sont jamais annulées, et si l'application ne peut pas terminer sa vérification, la réservation se déroule normalement.",
+    "keywords": [
+      "absences rendez-vous",
+      "no-show",
+      "bloquer clients",
+      "liste d'attente",
+      "annulations"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "Voir les absences de chaque client",
+      "Block clients from booking online": "Blocage de la réservation en ligne",
+      "Private notes on blocked clients": "Notes privées sur clients bloqués",
+      "Pro": "Pro",
+      "Everything in the free plan": "Tout le plan gratuit",
+      "Automatic blocking rules": "Règles de blocage automatiques",
+      "Set your own limit and time period": "Limite et période au choix"
+    }
+  },
+  "de": {
+    "name": "No-Show-Schutz & Warteliste",
+    "teaser": "No-Shows stoppen, freie Zeiten neu füllen",
+    "features": [
+      "No-Show-Quote, Wiederholer und Warnung vor dem Limit",
+      "Kunden mit einem Klick von Online-Buchungen sperren",
+      "Automatisch sperren nach festgelegten No-Shows (Pro)",
+      "Warteliste mailt Kunden, wenn ein Termin frei wird"
+    ],
+    "description": "Jeder verpasste Termin ist eine Zeit, die Sie anderen hätten geben können. No-Show Guard liest die No-Show-Markierungen aus Ihrem Booking Calendar und nutzt sie für Sie.\n\nSehen Sie die verpassten Termine jedes Kunden, Ihre No-Show-Quote und diesen Monat im Vergleich zum letzten. Sperren Sie einen Kunden mit einem Klick für Online-Buchungen; er kann Sie weiter anrufen oder anschreiben. Private Notiz hinzufügen, jederzeit entsperren, Liste als CSV herunterladen.\n\nNeu: eine Warteliste für volle Wochen. Fügen Sie das Formular „Auf die Warteliste“ zu Ihrer Website hinzu, und Kunden wählen passende Tage und Zeiten. Wird eine Buchung storniert, erhalten passende Kunden eine E-Mail mit Link zum Buchen der freien Zeit. Gesperrte Kunden werden übersprungen.\n\nIm Pro-Plan sperren Sie Kunden automatisch ab einer Regel wie 3 No-Shows in 180 Tagen und versenden unbegrenzt Wartelisten-Angebote (kostenlos: 3 pro Monat). Testen Sie Pro 14 Tage kostenlos.\n\nGemacht für Praxen, Salons und Studios. Bestehende Buchungen werden nie storniert, und kann die App ihre Prüfung nicht abschließen, läuft die Buchung normal weiter.",
+    "keywords": [
+      "no-show",
+      "kunden sperren",
+      "verpasste termine",
+      "warteliste",
+      "stornierungen"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "No-Shows jedes Kunden sehen",
+      "Block clients from booking online": "Kunden von Online-Buchung sperren",
+      "Private notes on blocked clients": "Private Notizen zu gesperrten Kunden",
+      "Pro": "Pro",
+      "Everything in the free plan": "Alles aus dem kostenlosen Plan",
+      "Automatic blocking rules": "Automatische Sperrregeln",
+      "Set your own limit and time period": "Eigenes Limit und Zeitraum festlegen"
+    }
+  },
+  "it": {
+    "name": "Anti No-Show e lista d'attesa",
+    "teaser": "Stop ai no-show, riempi gli orari annullati",
+    "features": [
+      "Tasso di no-show, clienti ricorrenti, avvisi di soglia",
+      "Blocca un cliente dalle prenotazioni online con un clic",
+      "Blocco automatico dopo un numero di no-show (Pro)",
+      "Lista d'attesa: email quando si libera un orario"
+    ],
+    "description": "Ogni appuntamento saltato è un orario che avresti potuto dare a qualcun altro. No-Show Guard legge i segni di No-Show del tuo Booking Calendar e li mette al lavoro.\n\nVedi gli appuntamenti saltati di ogni cliente, il tuo tasso di no-show e questo mese a confronto con il precedente. Blocca un cliente dalle prenotazioni online con un clic; può sempre chiamarti o scriverti. Aggiungi una nota privata, sblocca quando vuoi e scarica l'elenco in CSV.\n\nNovità: una lista d'attesa per le settimane piene. Aggiungi al tuo sito il modulo «Iscriviti alla lista d'attesa» e i clienti scelgono giorni e orari che preferiscono. Quando una prenotazione viene annullata, i clienti in corrispondenza ricevono un'email con un link per prenotare l'orario libero. I clienti bloccati vengono saltati.\n\nCon il piano Pro puoi bloccare automaticamente i clienti che raggiungono una regola, come 3 no-show in 180 giorni, e inviare offerte illimitate dalla lista d'attesa (il piano gratuito ne include 3 al mese). Prova Pro gratis per 14 giorni.\n\nPensato per cliniche, saloni e studi. Le prenotazioni esistenti non vengono mai annullate e, se l'app non riesce a completare il controllo, la prenotazione prosegue normalmente.",
+    "keywords": [
+      "no-show",
+      "blocca clienti",
+      "appuntamenti saltati",
+      "lista d'attesa",
+      "cancellazioni"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "Vedi i no-show di ogni cliente",
+      "Block clients from booking online": "Blocca le prenotazioni online",
+      "Private notes on blocked clients": "Note private sui clienti bloccati",
+      "Pro": "Pro",
+      "Everything in the free plan": "Tutto il piano gratuito",
+      "Automatic blocking rules": "Regole di blocco automatico",
+      "Set your own limit and time period": "Imposta limite e periodo"
+    }
+  },
+  "es": {
+    "name": "Ausencias y lista de espera",
+    "teaser": "Evita ausencias y rellena citas canceladas",
+    "features": [
+      "Tasa de ausencias, reincidentes y avisos de límite",
+      "Bloquea a un cliente de reservar online con un clic",
+      "Bloqueo automático tras un número de ausencias (Pro)",
+      "La lista de espera avisa por email si se libera una hora"
+    ],
+    "description": "Cada cita perdida es una hora que podrías haberle dado a otra persona. No-Show Guard lee las marcas de No-Show de tu Booking Calendar y las pone a trabajar.\n\nMira las citas perdidas de cada cliente, tu tasa de ausencias y este mes frente al anterior. Bloquea a un cliente para que no reserve online con un clic; aún puede llamarte o escribirte. Añade una nota privada, desbloquea cuando quieras y descarga la lista en CSV.\n\nNovedad: una lista de espera para las semanas con mucha demanda. Añade el formulario «Apuntarse a la lista de espera» a tu sitio y los clientes eligen los días y horas que les convienen. Cuando se cancela una reserva, los clientes que coinciden reciben un email con un enlace para reservar la hora libre. Los clientes bloqueados se omiten.\n\nCon el plan Pro, bloquea clientes automáticamente cuando alcancen una regla, como 3 ausencias en 180 días, y envía ofertas de lista de espera ilimitadas (el plan gratuito incluye 3 al mes). Prueba Pro gratis durante 14 días.\n\nPensado para clínicas, salones y estudios. Las reservas existentes nunca se cancelan, y si la app no puede completar su comprobación, la reserva sigue adelante con normalidad.",
+    "keywords": [
+      "ausencias",
+      "bloquear clientes",
+      "citas perdidas",
+      "lista de espera",
+      "cancelaciones"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "Ve las ausencias de cada cliente",
+      "Block clients from booking online": "Bloquea reservas online de clientes",
+      "Private notes on blocked clients": "Notas privadas en clientes bloqueados",
+      "Pro": "Pro",
+      "Everything in the free plan": "Todo lo del plan gratuito",
+      "Automatic blocking rules": "Reglas de bloqueo automático",
+      "Set your own limit and time period": "Define tu límite y periodo"
+    }
+  },
+  "pt": {
+    "name": "Anti-faltas e lista de espera",
+    "teaser": "Evite faltas e preencha horários cancelados",
+    "features": [
+      "Taxa de faltas, clientes recorrentes e alertas de limite",
+      "Bloqueie um cliente de agendar online com um clique",
+      "Bloqueio automático após um número de faltas (Pro)",
+      "Lista de espera avisa por e-mail quando um horário abre"
+    ],
+    "description": "Cada horário perdido por falta é um horário que você poderia ter oferecido a outra pessoa. O No-Show Guard lê as marcações de No-Show do seu Booking Calendar e as coloca para trabalhar.\n\nVeja os agendamentos perdidos de cada cliente, sua taxa de faltas e este mês comparado ao anterior. Bloqueie um cliente de agendar online com um clique; ele ainda pode ligar ou mandar mensagem. Adicione uma nota privada, desbloqueie quando quiser e baixe a lista em CSV.\n\nNovidade: uma lista de espera para semanas cheias. Adicione o formulário “Entrar na lista de espera” ao seu site e os clientes escolhem os dias e horários que combinam com eles. Quando um agendamento é cancelado, os clientes compatíveis recebem um e-mail com um link para reservar o horário livre. Clientes bloqueados são ignorados.\n\nNo plano Pro, bloqueie clientes automaticamente quando atingirem uma regra, como 3 faltas em 180 dias, e envie ofertas ilimitadas da lista de espera (o plano gratuito inclui 3 por mês). Experimente o Pro grátis por 14 dias.\n\nFeito para clínicas, salões e estúdios. Agendamentos existentes nunca são cancelados e, se o app não conseguir concluir a verificação, o agendamento segue normalmente.",
+    "keywords": [
+      "faltas",
+      "bloquear clientes",
+      "agendamentos perdidos",
+      "lista de espera",
+      "cancelamentos"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "See every client's no-shows": "Veja as faltas de cada cliente",
+      "Block clients from booking online": "Bloqueie clientes de agendar online",
+      "Private notes on blocked clients": "Notas privadas em clientes bloqueados",
+      "Pro": "Pro",
+      "Everything in the free plan": "Tudo do plano gratuito",
+      "Automatic blocking rules": "Regras de bloqueio automático",
+      "Set your own limit and time period": "Defina seu limite e período"
+    }
+  }
+}

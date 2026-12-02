@@ -1,0 +1,164 @@
+{
+  "en": {
+    "name": "Client Content Checklist",
+    "teaser": "Collect logos, text and photos from clients",
+    "features": [
+      "Ready-made checklists for business, store and booking sites",
+      "Clients send text, links and files from their dashboard",
+      "Approve each item or ask for changes with a note",
+      "Due dates, overdue flags and one-click reminders"
+    ],
+    "description": "Waiting for client content is the main reason website projects stall. Content Checklist puts everything you need from your client in one place, right inside their site dashboard.\n\nStart from a ready-made checklist for a business website, online store or appointments business, or add your own items. Each item explains exactly what you need: a logo file, an About text, service prices, team photos, a domain name.\n\nYour client fills in text, pastes links and uploads files and photos straight from their dashboard. You review each item and either approve it or ask for changes with a short note, which your client sees on the item.\n\nA progress bar shows what is approved, waiting for review and still missing. Give items a due date and overdue ones are flagged. One click copies a friendly reminder with due dates, or opens an email to your client (Pro).\n\nBuilt for web designers, agencies and freelancers who build sites for clients, and for business owners who want a clear list of what to prepare.\n\nFree plan: up to 10 checklist items. Pro plan: unlimited items and email reminders, with a 14-day free trial.",
+    "keywords": [
+      "client content",
+      "checklist",
+      "web designer",
+      "agency",
+      "onboarding"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Up to 10 checklist items",
+      "All templates": "All templates",
+      "Review and approval": "Review and approval",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Unlimited checklist items",
+      "File and photo uploads": "File and photo uploads"
+    }
+  },
+  "fr": {
+    "name": "Liste de contenus clients",
+    "teaser": "Recevez logos, textes et photos des clients",
+    "features": [
+      "Listes prêtes pour sites vitrine, boutiques, réservation",
+      "Textes, liens et fichiers via le tableau de bord client",
+      "Validez ou demandez des changements avec une note",
+      "Échéances, retards signalés, rappels en un clic"
+    ],
+    "description": "Attendre le contenu du client est la première cause de blocage des projets de site. Content Checklist réunit tout ce qu'il vous faut, dans le tableau de bord du site de votre client.\n\nPartez d'une liste prête à l'emploi pour un site d'entreprise, une boutique en ligne ou une activité sur rendez-vous, ou ajoutez vos éléments. Chaque élément explique ce qu'il faut : un logo, un texte de présentation, les tarifs, des photos de l'équipe, un nom de domaine.\n\nVotre client saisit du texte, colle des liens et envoie fichiers et photos depuis son tableau de bord. Vous validez chaque élément ou demandez des changements avec une courte note, qu'il voit sur l'élément.\n\nUne barre de progression montre ce qui est validé, en attente de revue et manquant. Donnez des échéances : les éléments en retard sont signalés. Un clic copie un rappel aimable avec les échéances, ou ouvre un e-mail à votre client (Pro).\n\nConçu pour les web designers, agences et freelances qui créent des sites pour leurs clients, et pour les chefs d'entreprise qui veulent savoir quoi préparer.\n\nPlan gratuit : jusqu'à 10 éléments. Plan Pro : éléments illimités et rappels par e-mail, avec 14 jours d'essai gratuit.",
+    "keywords": [
+      "contenu client",
+      "checklist",
+      "web designer",
+      "agence web",
+      "onboarding client"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Jusqu'à 10 éléments de liste",
+      "All templates": "Tous les modèles",
+      "Review and approval": "Revue et validation",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Éléments de liste illimités",
+      "File and photo uploads": "Envoi de fichiers et de photos"
+    }
+  },
+  "de": {
+    "name": "Kunden-Content-Checkliste",
+    "teaser": "Logos, Texte und Fotos von Kunden sammeln",
+    "features": [
+      "Fertige Checklisten für Business-, Shop-, Buchungsseiten",
+      "Kunden senden Text, Links und Dateien aus ihrem Dashboard",
+      "Jeden Punkt freigeben oder Änderungen per Notiz erbitten",
+      "Fristen, Überfällig-Hinweise, Erinnerungen per Klick"
+    ],
+    "description": "Das Warten auf Kundeninhalte ist der häufigste Grund, warum Website-Projekte stocken. Content Checklist bündelt alles, was Sie von Ihrem Kunden brauchen, direkt im Dashboard seiner Website.\n\nStarten Sie mit einer fertigen Checkliste für eine Business-Website, einen Onlineshop oder ein Geschäft mit Terminbuchung oder fügen Sie eigene Punkte hinzu. Jeder Punkt erklärt genau, was Sie brauchen: Logo-Datei, Über-uns-Text, Leistungspreise, Teamfotos, Domainname.\n\nIhr Kunde gibt Text ein, fügt Links ein und lädt Dateien und Fotos aus seinem Dashboard hoch. Sie geben jeden Punkt frei oder bitten mit einer kurzen Notiz um Änderungen, die Ihr Kunde am Punkt sieht.\n\nEin Fortschrittsbalken zeigt, was freigegeben ist, auf Prüfung wartet und noch fehlt. Setzen Sie Fristen, überfällige Punkte werden markiert. Ein Klick kopiert eine freundliche Erinnerung mit Fristen oder öffnet eine E-Mail an Ihren Kunden (Pro).\n\nGemacht für Webdesigner, Agenturen und Freelancer, die Websites für Kunden bauen, und für Unternehmer, die wissen wollen, was vorzubereiten ist.\n\nKostenloser Plan: bis zu 10 Checklistenpunkte. Pro-Plan: unbegrenzte Punkte und E-Mail-Erinnerungen, 14 Tage kostenlos testen.",
+    "keywords": [
+      "kundeninhalte",
+      "checkliste",
+      "webdesigner",
+      "agentur",
+      "kunden-onboarding"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Bis zu 10 Checklistenpunkte",
+      "All templates": "Alle Vorlagen",
+      "Review and approval": "Prüfung und Freigabe",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Unbegrenzte Checklistenpunkte",
+      "File and photo uploads": "Datei- und Foto-Uploads"
+    }
+  },
+  "it": {
+    "name": "Checklist contenuti clienti",
+    "teaser": "Raccogli loghi, testi e foto dai clienti",
+    "features": [
+      "Checklist pronte per siti aziendali, negozi, prenotazioni",
+      "I clienti inviano testi, link e file dalla loro dashboard",
+      "Approva ogni voce o chiedi modifiche con una nota",
+      "Scadenze, avvisi di ritardo e promemoria con un clic"
+    ],
+    "description": "L'attesa dei contenuti del cliente è il motivo principale per cui i progetti web si fermano. Content Checklist riunisce in un unico posto ciò che ti serve, nella dashboard del sito del cliente.\n\nParti da una checklist pronta per un sito aziendale, un negozio online o un'attività su appuntamento, o aggiungi le tue voci. Ogni voce spiega cosa serve: file del logo, testo Chi siamo, prezzi dei servizi, foto del team, nome di dominio.\n\nIl cliente compila testi, incolla link e carica file e foto dalla sua dashboard. Tu approvi ogni voce oppure chiedi modifiche con una breve nota, che il cliente vede sulla voce.\n\nUna barra di avanzamento mostra cosa è approvato, in attesa di revisione e mancante. Assegna scadenze: le voci in ritardo vengono segnalate. Un clic copia un promemoria cordiale con le scadenze o apre un'email al cliente (Pro).\n\nPensato per web designer, agenzie e freelance che realizzano siti per i clienti e per i titolari che vogliono un elenco chiaro di cosa preparare.\n\nPiano gratuito: fino a 10 voci. Piano Pro: voci illimitate e promemoria via email, con 14 giorni di prova gratuita.",
+    "keywords": [
+      "contenuti cliente",
+      "checklist",
+      "web designer",
+      "agenzia web",
+      "onboarding clienti"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Fino a 10 voci di checklist",
+      "All templates": "Tutti i modelli",
+      "Review and approval": "Revisione e approvazione",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Voci di checklist illimitate",
+      "File and photo uploads": "Upload di file e foto"
+    }
+  },
+  "es": {
+    "name": "Lista de contenido del cliente",
+    "teaser": "Reúne logos, textos y fotos de tus clientes",
+    "features": [
+      "Listas prediseñadas para webs de empresa, tienda, reservas",
+      "Clientes envían textos, enlaces y archivos desde su panel",
+      "Aprueba cada elemento o pide cambios con una nota",
+      "Fechas límite, avisos de retraso y recordatorios en un clic"
+    ],
+    "description": "Esperar el contenido del cliente es la principal razón por la que se atascan los proyectos web. Content Checklist reúne lo que necesitas de tu cliente en un solo lugar, dentro del panel de su sitio.\n\nParte de una lista prediseñada para un sitio de empresa, una tienda online o un negocio con citas, o añade tus propios elementos. Cada uno explica lo que necesitas: logo, texto de Quiénes somos, precios de servicios, fotos del equipo, nombre de dominio.\n\nTu cliente escribe textos, pega enlaces y sube archivos y fotos desde su panel. Tú apruebas cada elemento o pides cambios con una nota breve, que tu cliente ve en el elemento.\n\nUna barra de progreso muestra qué está aprobado, qué espera revisión y qué falta. Pon fechas límite y los atrasados se marcan. Un clic copia un recordatorio amable con las fechas o abre un email a tu cliente (Pro).\n\nPensado para diseñadores web, agencias y freelancers que crean sitios para clientes, y para dueños de negocio que quieren una lista clara de lo que preparar.\n\nPlan gratuito: hasta 10 elementos. Plan Pro: elementos ilimitados y recordatorios por email, con 14 días de prueba gratis.",
+    "keywords": [
+      "contenido del cliente",
+      "lista de verificación",
+      "diseñador web",
+      "agencia web",
+      "onboarding de clientes"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Hasta 10 elementos de lista",
+      "All templates": "Todas las plantillas",
+      "Review and approval": "Revisión y aprobación",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Elementos de lista ilimitados",
+      "File and photo uploads": "Subida de archivos y fotos"
+    }
+  },
+  "pt": {
+    "name": "Lista de conteúdo do cliente",
+    "teaser": "Reúna logos, textos e fotos dos clientes",
+    "features": [
+      "Checklists prontas para sites de empresa, loja e agenda",
+      "Clientes enviam textos, links e arquivos pelo painel",
+      "Aprove cada item ou peça ajustes com uma nota",
+      "Prazos, alertas de atraso e lembretes com um clique"
+    ],
+    "description": "Esperar o conteúdo do cliente é o principal motivo de projetos de site travarem. O Content Checklist reúne o que você precisa do cliente em um só lugar, no painel do site dele.\n\nComece com uma checklist pronta para site de empresa, loja online ou negócio com agendamentos, ou adicione seus itens. Cada item explica o que você precisa: logo, texto Sobre, preços de serviços, fotos da equipe, nome de domínio.\n\nSeu cliente preenche textos, cola links e envia arquivos e fotos pelo painel. Você aprova cada item ou pede ajustes com uma nota curta, que o cliente vê no item.\n\nUma barra de progresso mostra o que está aprovado, aguardando revisão e faltando. Defina prazos e os atrasados são sinalizados. Um clique copia um lembrete simpático com os prazos ou abre um e-mail para o cliente (Pro).\n\nFeito para web designers, agências e freelancers que criam sites para clientes, e para donos de negócio que querem uma lista clara do que preparar.\n\nPlano gratuito: até 10 itens. Plano Pro: itens ilimitados e lembretes por e-mail, com 14 dias de teste grátis.",
+    "keywords": [
+      "conteúdo do cliente",
+      "checklist",
+      "web designer",
+      "agência",
+      "onboarding de clientes"
+    ],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 10 checklist items": "Até 10 itens de checklist",
+      "All templates": "Todos os modelos",
+      "Review and approval": "Revisão e aprovação",
+      "Pro": "Pro",
+      "Unlimited checklist items": "Itens de checklist ilimitados",
+      "File and photo uploads": "Envio de arquivos e fotos"
+    }
+  }
+}
