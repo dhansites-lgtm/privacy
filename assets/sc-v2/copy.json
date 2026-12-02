@@ -1,0 +1,146 @@
+{
+  "en": {
+    "name": "School Calendar & Term Dates",
+    "teaser": "Term dates families can add to their calendars",
+    "features": [
+      "Show term dates, holidays and closures on any page",
+      "Families add one date, or all of them, to their calendar",
+      "Add dates in your dashboard or start from sample terms",
+      "Pro: show your Events or CMS dates, plus design settings"
+    ],
+    "description": "School Calendar shows your school, nursery or club's key dates on your site: term starts and ends, holidays, closures, exams and events.\n\nAdd dates in the School Calendar dashboard, or start with a set of sample term dates and edit them. Give each date a type, and add times, a place and a short note if you like. The widget lists upcoming dates by month, each marked with its type colour, and drops dates once they are over.\n\nEvery date has an \"Add to calendar\" button. Families can open it in Google Calendar or download it for Apple Calendar and Outlook. An \"Add all dates\" button saves the whole list in one file, so parents get every term date into their own calendar in one step. Each download is a copy: if a date changes, update it here and families can add it again.\n\nThe free plan includes up to 30 dates. Pro ($4.99 a month) adds unlimited dates, can show dates from your Events app or from any CMS collection, and adds design settings: colours, fonts and layout.\n\nAll-day dates stay exactly as you entered them, whatever time zone a visitor is in.\n\nQuestions? Email dhansites@gmail.com or call +91 70204 16950.",
+    "keywords": ["school calendar", "term dates", "school holidays", "academic calendar", "add to calendar"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Up to 30 term dates and holidays",
+      "Add to Google, Apple or Outlook": "Add to Google, Apple or Outlook",
+      "Dates grouped by month": "Dates grouped by month",
+      "Works on phones and computers": "Works on phones and computers",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Show dates from Wix Events",
+      "Show dates from any CMS collection": "Show dates from any CMS collection",
+      "Unlimited term dates and holidays": "Unlimited term dates and holidays",
+      "Colours, fonts and layout styles": "Colours, fonts and layout styles"
+    }
+  },
+  "fr": {
+    "name": "Calendrier scolaire",
+    "teaser": "Dates scolaires à ajouter à l'agenda",
+    "features": [
+      "Rentrées, vacances et fermetures sur n'importe quelle page",
+      "Les familles ajoutent une date, ou toutes, à leur agenda",
+      "Saisissez vos dates ou partez d'un exemple de calendrier",
+      "Pro : dates d'Events ou du CMS, et réglages de design"
+    ],
+    "description": "School Calendar affiche sur votre site les dates clés de votre école, crèche ou club : rentrées, vacances, fermetures, examens et événements.\n\nAjoutez vos dates dans le tableau de bord School Calendar, ou partez d'un exemple de calendrier à modifier. Donnez un type à chaque date, avec heure, lieu et note si vous le souhaitez. Le widget liste les dates à venir par mois, avec la couleur de leur type, sans les dates passées.\n\nChaque date a un bouton « Ajouter au calendrier ». Les familles l'ouvrent dans Google Calendar ou le téléchargent pour Apple Calendar et Outlook. « Ajouter toutes les dates » enregistre la liste dans un seul fichier : une étape suffit aux parents. Un téléchargement est une copie : si une date change, modifiez-la ici ; les familles pourront la rajouter.\n\nLe plan gratuit inclut jusqu'à 30 dates. Pro (4,99 $ par mois) offre des dates illimitées, affiche les dates d'Events ou d'une collection CMS, et ajoute des réglages de design : couleurs, polices et mise en page.\n\nLes dates sur la journée restent telles que saisies, quel que soit le fuseau horaire du visiteur.\n\nQuestions ? Écrivez à dhansites@gmail.com ou appelez le +91 70204 16950.",
+    "keywords": ["calendrier scolaire", "dates des vacances", "dates de rentrée", "calendrier de l'année", "ajouter à l'agenda"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Jusqu'à 30 dates et vacances",
+      "Add to Google, Apple or Outlook": "Ajout à Google, Apple ou Outlook",
+      "Dates grouped by month": "Dates classées par mois",
+      "Works on phones and computers": "Sur mobile et ordinateur",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Dates de votre application Events",
+      "Show dates from any CMS collection": "Dates de toute collection CMS",
+      "Unlimited term dates and holidays": "Dates et vacances illimitées",
+      "Colours, fonts and layout styles": "Couleurs, polices et mise en page"
+    }
+  },
+  "de": {
+    "name": "Schulkalender",
+    "teaser": "Termine, die Familien im Kalender speichern",
+    "features": [
+      "Schultermine, Ferien und Schließtage auf jeder Seite",
+      "Familien speichern einen oder alle Termine im Kalender",
+      "Termine im Dashboard eintragen oder mit Beispielen starten",
+      "Pro: Termine aus Events oder CMS, plus Design-Optionen"
+    ],
+    "description": "School Calendar zeigt die wichtigen Termine Ihrer Schule, Kita oder Ihres Vereins auf Ihrer Website: Schulbeginn und -ende, Ferien, Schließtage, Prüfungen und Veranstaltungen.\n\nTragen Sie Termine im Dashboard ein oder starten Sie mit Beispielterminen. Jeder Termin bekommt eine Art, auf Wunsch auch Uhrzeit, Ort und eine kurze Notiz. Das Widget listet kommende Termine nach Monat, jeweils in der Farbe der Art, und blendet vergangene aus.\n\nJeder Termin hat eine Schaltfläche „Zum Kalender hinzufügen“. Familien öffnen ihn in Google Calendar oder laden ihn für Apple Calendar und Outlook herunter. „Alle Termine hinzufügen“ speichert die ganze Liste in einer Datei: ein Schritt für Eltern. Jeder Download ist eine Kopie: Ändert sich ein Termin, passen Sie ihn hier an und Familien können ihn erneut hinzufügen.\n\nDer kostenlose Plan enthält bis zu 30 Termine. Pro (4,99 $ pro Monat) bietet unbegrenzt viele Termine, zeigt Termine aus Events oder CMS-Sammlungen und bringt Design-Optionen: Farben, Schriften und Layout.\n\nGanztägige Termine bleiben genau so, wie Sie sie eingeben, in jeder Zeitzone.\n\nFragen? Schreiben Sie an dhansites@gmail.com oder rufen Sie +91 70204 16950 an.",
+    "keywords": ["schulkalender", "termine schule", "schulferien", "schuljahr kalender", "zum kalender hinzufügen"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Bis zu 30 Termine und Ferien",
+      "Add to Google, Apple or Outlook": "Für Google, Apple oder Outlook",
+      "Dates grouped by month": "Termine nach Monat gruppiert",
+      "Works on phones and computers": "Für Handy und Computer",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Termine aus Ihrer Events-App",
+      "Show dates from any CMS collection": "Termine aus jeder CMS-Sammlung",
+      "Unlimited term dates and holidays": "Unbegrenzt Termine und Ferien",
+      "Colours, fonts and layout styles": "Farben, Schriften und Layouts"
+    }
+  },
+  "it": {
+    "name": "Calendario scolastico",
+    "teaser": "Date scolastiche da aggiungere al calendario",
+    "features": [
+      "Date di inizio, vacanze e chiusure su qualsiasi pagina",
+      "Le famiglie aggiungono una data, o tutte, al calendario",
+      "Inserisci le date nella dashboard o parti da un esempio",
+      "Pro: date da Events o CMS e impostazioni di design"
+    ],
+    "description": "School Calendar mostra sul tuo sito le date importanti di scuola, asilo o club: inizio e fine dei periodi, vacanze, chiusure, esami ed eventi.\n\nAggiungi le date nella dashboard di School Calendar, oppure parti da un set di date di esempio e modificalo. Dai a ogni data un tipo e, se vuoi, orario, luogo e una breve nota. Il widget elenca le prossime date per mese, ognuna con il colore del suo tipo, e toglie quelle passate.\n\nOgni data ha un pulsante «Aggiungi al calendario». Le famiglie lo aprono in Google Calendar o lo scaricano per Apple Calendar e Outlook. «Aggiungi tutte le date» salva l'intero elenco in un solo file, così i genitori hanno tutte le date nel proprio calendario in un passaggio. Ogni download è una copia: se una data cambia, aggiornala qui e le famiglie potranno aggiungerla di nuovo.\n\nIl piano gratuito include fino a 30 date. Pro (4,99 $ al mese) offre date illimitate, può mostrare le date della tua app Events o di qualsiasi raccolta CMS e aggiunge impostazioni di design: colori, caratteri e layout.\n\nLe date di tutto il giorno restano come le hai inserite, in qualsiasi fuso orario.\n\nDomande? Scrivi a dhansites@gmail.com o chiama il +91 70204 16950.",
+    "keywords": ["calendario scolastico", "date scuola", "vacanze scolastiche", "calendario anno scolastico", "aggiungi al calendario"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Fino a 30 date e vacanze",
+      "Add to Google, Apple or Outlook": "Aggiungi a Google, Apple o Outlook",
+      "Dates grouped by month": "Date raggruppate per mese",
+      "Works on phones and computers": "Funziona su telefono e computer",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Date dalla tua app Events",
+      "Show dates from any CMS collection": "Date da qualsiasi raccolta CMS",
+      "Unlimited term dates and holidays": "Date e vacanze illimitate",
+      "Colours, fonts and layout styles": "Colori, caratteri e layout"
+    }
+  },
+  "es": {
+    "name": "Calendario escolar",
+    "teaser": "Fechas del curso para añadir al calendario",
+    "features": [
+      "Inicios, vacaciones y cierres en cualquier página",
+      "Las familias añaden una fecha, o todas, a su calendario",
+      "Añade fechas en el panel o parte de un curso de ejemplo",
+      "Pro: fechas de Events o CMS y ajustes de diseño"
+    ],
+    "description": "School Calendar muestra en tu web las fechas clave de tu colegio, guardería o club: inicios y finales de trimestre, vacaciones, cierres, exámenes y eventos.\n\nAñade las fechas en el panel de School Calendar, o empieza con unas fechas de ejemplo y edítalas. Da a cada fecha un tipo y, si quieres, hora, lugar y una nota breve. El widget lista las próximas fechas por mes, cada una con el color de su tipo, y quita las que ya pasaron.\n\nCada fecha tiene un botón «Añadir al calendario». Las familias la abren en Google Calendar o la descargan para Apple Calendar y Outlook. «Añadir todas las fechas» guarda toda la lista en un solo archivo, así los padres las tienen todas en un paso. Cada descarga es una copia: si una fecha cambia, actualízala aquí y las familias podrán añadirla de nuevo.\n\nEl plan gratuito incluye hasta 30 fechas. Pro (4,99 $ al mes) ofrece fechas ilimitadas, muestra fechas de tu app Events o de una colección CMS y añade ajustes de diseño: colores, fuentes y distribución.\n\nLas fechas de todo el día se mantienen tal como las introdujiste, sea cual sea la zona horaria del visitante.\n\n¿Preguntas? Escribe a dhansites@gmail.com o llama al +91 70204 16950.",
+    "keywords": ["calendario escolar", "fechas del curso", "vacaciones escolares", "calendario académico", "añadir al calendario"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Hasta 30 fechas y vacaciones",
+      "Add to Google, Apple or Outlook": "Añadir a Google, Apple u Outlook",
+      "Dates grouped by month": "Fechas agrupadas por mes",
+      "Works on phones and computers": "Funciona en móvil y ordenador",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Fechas de tu app Events",
+      "Show dates from any CMS collection": "Fechas de cualquier colección CMS",
+      "Unlimited term dates and holidays": "Fechas y vacaciones ilimitadas",
+      "Colours, fonts and layout styles": "Colores, fuentes y distribución"
+    }
+  },
+  "pt": {
+    "name": "Calendário escolar",
+    "teaser": "Datas escolares para adicionar à agenda",
+    "features": [
+      "Início de período, feriados e recessos em qualquer página",
+      "Famílias adicionam uma data, ou todas, à agenda",
+      "Cadastre datas no painel ou comece com um exemplo",
+      "Pro: datas do Events ou CMS e ajustes de design"
+    ],
+    "description": "O School Calendar mostra no seu site as datas importantes da escola, creche ou clube: início e fim de períodos, férias, recessos, provas e eventos.\n\nCadastre as datas no painel do School Calendar ou comece com datas de exemplo e edite. Dê um tipo a cada data e, se quiser, horário, local e uma nota curta. O widget lista as próximas datas por mês, cada uma com a cor do seu tipo, e remove as que já passaram.\n\nToda data tem um botão «Adicionar à agenda». As famílias abrem no Google Calendar ou baixam para o Apple Calendar e o Outlook. «Adicionar todas as datas» salva a lista inteira em um só arquivo, e os pais levam todas as datas para a própria agenda em um passo. Cada download é uma cópia: se uma data mudar, atualize aqui e as famílias poderão adicioná-la de novo.\n\nO plano gratuito inclui até 30 datas. O Pro (US$ 4,99 por mês) libera datas ilimitadas, pode mostrar datas do seu app Events ou de qualquer coleção CMS e traz ajustes de design: cores, fontes e layout.\n\nDatas de dia inteiro ficam exatamente como você digitou, em qualquer fuso horário.\n\nDúvidas? Escreva para dhansites@gmail.com ou ligue para +91 70204 16950.",
+    "keywords": ["calendário escolar", "datas escolares", "feriados escolares", "calendário letivo", "adicionar à agenda"],
+    "plans": {
+      "Basic": "Basic",
+      "Up to 30 term dates and holidays": "Até 30 datas e feriados",
+      "Add to Google, Apple or Outlook": "Adicione ao Google, Apple ou Outlook",
+      "Dates grouped by month": "Datas agrupadas por mês",
+      "Works on phones and computers": "Funciona no celular e no computador",
+      "Pro": "Pro",
+      "Show dates from Wix Events": "Datas do seu app Events",
+      "Show dates from any CMS collection": "Datas de qualquer coleção CMS",
+      "Unlimited term dates and holidays": "Datas e feriados ilimitados",
+      "Colours, fonts and layout styles": "Cores, fontes e layout"
+    }
+  }
+}
