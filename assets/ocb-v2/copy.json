@@ -1,0 +1,151 @@
+{
+  "en": {
+    "features": [
+      "Shows your next free times right on any page",
+      "One tap opens the booking form with the time already chosen",
+      "Pro: \"I’m flexible\" finder, more times and design settings",
+      "Works with appointments, classes and courses"
+    ],
+    "description": "One-Click Booking works together with the Bookings app. Please add Bookings to your site and set up at least one appointment, class or course before installing.\n\nMany booking pages make clients open a calendar, pick a date and then pick a time. One-Click Booking shows your next open times right on the pages clients already visit.\n\nEach time is a simple button, for example \"Tomorrow 10:00 am\". One tap opens your booking form with that time already chosen, so clients only add their details. Classes show their next sessions with spots left, courses their start date. Your booking setup stays in charge of payment, policies and confirmations.\n\nWith Pro, clients who don’t mind when can tap \"I’m flexible\", choose a day and a part of the day, and book the earliest free time that fits.\n\nPro ($4.99 a month, 14 days free) also adds a \"See more times\" button and design settings: colours, fonts, outline or filled buttons and corner rounding. On every plan you choose the service, heading, number of times, how far ahead to look (up to 60 days) and the button text. Times show in each visitor’s local time.\n\nQuestions? Email dhansites@gmail.com or call +91 70204 16950."
+  },
+  "fr": {
+    "name": "Réservation en un clic",
+    "teaser": "Vos clients réservent votre prochain créneau",
+    "features": [
+      "Vos prochains créneaux libres sur n'importe quelle page",
+      "Un clic ouvre le formulaire avec l'heure déjà choisie",
+      "Pro : « Je suis flexible », plus d'horaires et design",
+      "Rendez-vous, cours collectifs et formations"
+    ],
+    "description": "One-Click Booking fonctionne avec l'application Réservations. Ajoutez-la à votre site et créez au moins un rendez-vous, un cours ou une formation avant l'installation.\n\nSouvent, il faut ouvrir un calendrier, choisir une date puis une heure. One-Click Booking affiche vos prochains créneaux libres sur les pages que vos clients visitent déjà.\n\nChaque créneau est un simple bouton, par exemple « Demain 10:00 ». Un clic ouvre votre formulaire avec l'heure déjà choisie : le client n'ajoute que ses coordonnées. Les cours affichent leurs prochaines séances et les places restantes, les formations leur date de début. Paiement, conditions et confirmations restent gérés par vos réservations.\n\nAvec Pro, un client sans préférence touche « Je suis flexible », choisit un jour et un moment, et réserve le premier créneau qui convient.\n\nPro (4,99 $ par mois, 14 jours gratuits) ajoute aussi « Voir plus d'horaires » et des réglages de design : couleurs, polices, boutons pleins ou contour, coins arrondis. Sur tous les plans, vous choisissez le service, le titre, le nombre de créneaux, la période (jusqu'à 60 jours) et le texte du bouton.\n\nQuestions ? dhansites@gmail.com ou +91 70204 16950.",
+    "keywords": [
+      "réservation",
+      "rendez-vous",
+      "créneaux libres",
+      "agenda",
+      "réserver"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "\"I'm flexible\" time finder": "Recherche « Je suis flexible »",
+      "See more times button": "Bouton « Voir plus d'horaires »",
+      "Colours, fonts and button styles": "Couleurs, polices et boutons",
+      "Basic": "Basique",
+      "Next free times on any page": "Prochains créneaux sur toute page",
+      "One tap opens the booking form": "Un clic ouvre le formulaire",
+      "Times in each visitor's local time": "Heures à l'heure locale du visiteur"
+    }
+  },
+  "de": {
+    "name": "Ein-Klick-Buchung",
+    "teaser": "Kunden buchen Ihren nächsten freien Termin",
+    "features": [
+      "Zeigt Ihre nächsten freien Termine auf jeder Seite",
+      "Ein Tipp öffnet das Formular mit gewählter Uhrzeit",
+      "Pro: „Ich bin flexibel“, mehr Zeiten und Design",
+      "Für Termine, Kurse und Kursreihen"
+    ],
+    "description": "One-Click Booking arbeitet mit der Buchungs-App zusammen. Fügen Sie sie Ihrer Website hinzu und legen Sie vor der Installation mindestens einen Termin, Kurs oder eine Kursreihe an.\n\nViele Buchungsseiten lassen Kunden erst einen Kalender öffnen, ein Datum und dann eine Uhrzeit wählen. One-Click Booking zeigt Ihre nächsten freien Zeiten direkt auf den Seiten, die Kunden ohnehin besuchen.\n\nJede Zeit ist ein einfacher Button, zum Beispiel „Morgen 10:00“. Ein Tipp öffnet Ihr Buchungsformular mit bereits gewählter Uhrzeit, Kunden ergänzen nur ihre Daten. Kurse zeigen die nächsten Termine mit freien Plätzen, Kursreihen ihr Startdatum. Zahlung, Regeln und Bestätigungen bleiben bei Ihrer Buchung.\n\nMit Pro tippen flexible Kunden auf „Ich bin flexibel“, wählen Tag und Tageszeit und buchen den frühesten passenden Termin.\n\nPro (4,99 $ im Monat, 14 Tage gratis) bietet zudem „Mehr Zeiten“ und Design: Farben, Schriften, gefüllte oder umrandete Buttons und Ecken. In jedem Plan wählen Sie Leistung, Überschrift, Anzahl der Zeiten, Zeitraum (bis 60 Tage) und Button-Text.\n\nFragen? dhansites@gmail.com oder +91 70204 16950.",
+    "keywords": [
+      "buchung",
+      "termine",
+      "terminbuchung",
+      "freie zeiten",
+      "online buchen"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "\"I'm flexible\" time finder": "Suche „Ich bin flexibel“",
+      "See more times button": "Button „Mehr Zeiten“",
+      "Colours, fonts and button styles": "Farben, Schriften, Buttons",
+      "Basic": "Basis",
+      "Next free times on any page": "Freie Zeiten auf jeder Seite",
+      "One tap opens the booking form": "Ein Tipp öffnet das Formular",
+      "Times in each visitor's local time": "Zeiten in Ortszeit des Besuchers"
+    }
+  },
+  "it": {
+    "name": "Prenotazione in un clic",
+    "teaser": "I clienti prenotano il prossimo orario libero",
+    "features": [
+      "Mostra i prossimi orari liberi su qualsiasi pagina",
+      "Un tocco apre il modulo con l'orario già scelto",
+      "Pro: \"Sono flessibile\", più orari e design",
+      "Per appuntamenti, lezioni e corsi"
+    ],
+    "description": "One-Click Booking funziona con l'app Prenotazioni. Aggiungila al sito e crea almeno un appuntamento, una lezione o un corso prima dell'installazione.\n\nMolte pagine di prenotazione costringono ad aprire un calendario, scegliere una data e poi un orario. One-Click Booking mostra i tuoi prossimi orari liberi sulle pagine che i clienti già visitano.\n\nOgni orario è un semplice pulsante, per esempio \"Domani 10:00\". Un tocco apre il modulo di prenotazione con l'orario già scelto: il cliente aggiunge solo i suoi dati. Le lezioni mostrano le prossime sessioni con i posti liberi, i corsi la data di inizio. Pagamenti, regole e conferme restano gestiti dalle tue prenotazioni.\n\nCon Pro, chi non ha preferenze tocca \"Sono flessibile\", sceglie giorno e momento e prenota il primo orario libero adatto.\n\nPro (4,99 $ al mese, 14 giorni gratis) aggiunge \"Vedi altri orari\" e impostazioni di design: colori, font, pulsanti pieni o con bordo, angoli. In ogni piano scegli servizio, titolo, numero di orari, periodo (fino a 60 giorni) e testo del pulsante.\n\nDomande? dhansites@gmail.com o +91 70204 16950.",
+    "keywords": [
+      "prenotazione",
+      "appuntamenti",
+      "orari liberi",
+      "agenda",
+      "prenota ora"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "\"I'm flexible\" time finder": "Ricerca \"Sono flessibile\"",
+      "See more times button": "Pulsante \"Vedi altri orari\"",
+      "Colours, fonts and button styles": "Colori, font e pulsanti",
+      "Basic": "Base",
+      "Next free times on any page": "Orari liberi su ogni pagina",
+      "One tap opens the booking form": "Un tocco apre il modulo",
+      "Times in each visitor's local time": "Orari nell'ora locale del visitatore"
+    }
+  },
+  "es": {
+    "name": "Reserva en un clic",
+    "teaser": "Tus clientes reservan tu próximo hueco libre",
+    "features": [
+      "Muestra tus próximas horas libres en cualquier página",
+      "Un toque abre el formulario con la hora ya elegida",
+      "Pro: \"Soy flexible\", más horas y diseño",
+      "Para citas, clases y cursos"
+    ],
+    "description": "One-Click Booking funciona con la app Reservas. Añádela a tu sitio y crea al menos una cita, una clase o un curso antes de instalarla.\n\nMuchas páginas de reserva obligan a abrir un calendario, elegir una fecha y luego una hora. One-Click Booking muestra tus próximas horas libres en las páginas que tus clientes ya visitan.\n\nCada hora es un simple botón, por ejemplo \"Mañana 10:00\". Un toque abre tu formulario con esa hora ya elegida, así el cliente solo añade sus datos. Las clases muestran sus próximas sesiones con plazas libres y los cursos su fecha de inicio. Pagos, políticas y confirmaciones siguen a cargo de tus reservas.\n\nCon Pro, quien no tiene preferencia toca \"Soy flexible\", elige día y momento, y reserva la primera hora libre que encaje.\n\nPro (4,99 $ al mes, 14 días gratis) añade también \"Ver más horas\" y ajustes de diseño: colores, fuentes, botones rellenos o con borde y esquinas. En todos los planes eliges el servicio, el título, cuántas horas, cuánto adelante buscar (hasta 60 días) y el texto del botón.\n\n¿Preguntas? dhansites@gmail.com o +91 70204 16950.",
+    "keywords": [
+      "reservas",
+      "citas",
+      "horas libres",
+      "agenda",
+      "reservar"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "\"I'm flexible\" time finder": "Buscador \"Soy flexible\"",
+      "See more times button": "Botón \"Ver más horas\"",
+      "Colours, fonts and button styles": "Colores, fuentes y botones",
+      "Basic": "Básico",
+      "Next free times on any page": "Horas libres en cualquier página",
+      "One tap opens the booking form": "Un toque abre el formulario",
+      "Times in each visitor's local time": "Horas en la hora local del visitante"
+    }
+  },
+  "pt": {
+    "name": "Reserva em um clique",
+    "teaser": "Clientes reservam seu próximo horário livre",
+    "features": [
+      "Mostra seus próximos horários livres em qualquer página",
+      "Um toque abre o formulário com o horário já escolhido",
+      "Pro: \"Sou flexível\", mais horários e design",
+      "Para agendamentos, aulas e cursos"
+    ],
+    "description": "One-Click Booking funciona com o app Agendamentos. Adicione-o ao seu site e crie pelo menos um atendimento, uma aula ou um curso antes de instalar.\n\nMuitas páginas de agendamento obrigam a abrir um calendário, escolher uma data e depois um horário. One-Click Booking mostra seus próximos horários livres nas páginas que os clientes já visitam.\n\nCada horário é um botão simples, por exemplo \"Amanhã 10:00\". Um toque abre seu formulário com o horário já escolhido, e o cliente só preenche os dados. Aulas mostram as próximas sessões com vagas, cursos a data de início. Pagamento, políticas e confirmações continuam com seus agendamentos.\n\nCom o Pro, quem não tem preferência toca em \"Sou flexível\", escolhe o dia e o período e reserva o primeiro horário livre.\n\nO Pro (US$ 4,99 por mês, 14 dias grátis) também traz \"Ver mais horários\" e ajustes de design: cores, fontes, botões preenchidos ou com contorno e cantos. Em todos os planos você escolhe o serviço, o título, quantos horários, até quando buscar (até 60 dias) e o texto do botão.\n\nDúvidas? dhansites@gmail.com ou +91 70204 16950.",
+    "keywords": [
+      "agendamento",
+      "reservas",
+      "horários livres",
+      "agenda",
+      "agendar"
+    ],
+    "plans": {
+      "Pro": "Pro",
+      "\"I'm flexible\" time finder": "Busca \"Sou flexível\"",
+      "See more times button": "Botão \"Ver mais horários\"",
+      "Colours, fonts and button styles": "Cores, fontes e botões",
+      "Basic": "Básico",
+      "Next free times on any page": "Horários livres em qualquer página",
+      "One tap opens the booking form": "Um toque abre o formulário",
+      "Times in each visitor's local time": "Horários no fuso do visitante"
+    }
+  }
+}
